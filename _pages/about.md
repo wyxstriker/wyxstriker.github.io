@@ -16,8 +16,8 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-Hello😊, I am a PhD student in Research Center for Social Computing and Interactive Robotics (SCIR), at Harbin Institute of Technology (HIT, China).
-My advisor is Prof. [Wanxiang Che](https://chewanxiang.com).
+Hello! I received my PhD from Harbin Institute of Technology (HIT), China, in December 2026.
+I conducted my doctoral research at the Research Center for Social Computing and Interactive Robotics (SCIR) under the supervision of Prof. [Wanxiang Che](https://chewanxiang.com).
 Previously, my primary research interests were centered on deep learning for natural language generation (NLG), such as grammatical error correction. Recently, I have shifted my focus to studying efficient inference for large language models, particularly in the area of speculative decoding.
 
 My main research interest is **efficient LLMs**, including inference acceleration and synthetic data.
@@ -26,6 +26,7 @@ If you are interested in my research or potential collaborations, please feel fr
 If you like the template of this homepage, welcome to star and fork Yi Ren's open-sourced template version [AcadHomepage ![](https://img.shields.io/github/stars/RayeRen/acad-homepage.github.io?style=social)](https://github.com/RayeRen/acad-homepage.github.io).
 
 # 🔥 News
+- *2026.12*: &nbsp;🎓 I graduated from Harbin Institute of Technology with a PhD!
 - *2026.08*: &nbsp;🎉🎉 Qwen Sparse Attention (QSA), which I contributed to, has been adopted in [Qwen3.8-Flash](https://docs.qwencloud.com/developer-guides/getting-started/latest-model). Check out our [technical report](https://arxiv.org/abs/2608.30320)!
 - *2026.04*: &nbsp;🎉🎉 Our [SeerSC](https://arxiv.org/abs/2511.09345) is accepted by ACL 2026 Findings.
 - *2026.01*: &nbsp;🎉🎉 Our [ProxyAttn](https://arxiv.org/pdf/2509.24745) is accepted by ICLR 2026.
@@ -80,7 +81,7 @@ If you like the template of this homepage, welcome to star and fork Yi Ren's ope
 - **1st place** in Chinese Essay Fluency Evaluation, CCL2023
 
 # 📖 Educations
-- *2022.09 - Now*, Master-Phd Student, Harbin Institute of Technology, Harbin.
+- *2022.09 - 2026.12*, Integrated Master's and PhD Program, Harbin Institute of Technology, Harbin.
 - *2018.09 - 2022.06*, Undergraduate, Harbin Institute of Technology, Harbin.
 
 # 💻 Internships
