@@ -80,7 +80,7 @@ If you like the template of this homepage, welcome to star and fork Yi Ren's ope
 - *2018.09 - 2022.06*, Undergraduate, Harbin Institute of Technology, Harbin.
 
 # 💻 Internships
-- *Apr 2026 – Present*, Qwen Team, Alibaba
+- *Apr 2026 – Dec 2026*, Qwen Team, Alibaba
 - *Jun 2025 – Mar 2026*, Baidu
 - *Jun 2023 – Sep 2023*, Joint Laboratory of HIT and iFLYTEK Research (HFL)
 
